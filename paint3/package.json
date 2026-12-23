@@ -1,0 +1,13 @@
+{
+  "name": "vesper-tide-workshop",
+  "version": "5.0.0",
+  "private": true,
+  "description": "暮潮圣堂 · 场景图层与声音生成工具",
+  "scripts": {
+    "render": "node render.cjs",
+    "sound": "node music.cjs && node suite.cjs && node starfall.cjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "takes": [
+    {
+      "name": "knock1",
+      "sha256": "0c76c88bff7e58012ec0ae9b367a2ec1d04897e2ec5d2e7ae668cff587c09da8"
+    },
+    {
+      "name": "knock2",
+      "sha256": "7f01eb95b52f4e3782755f2455942a2d452e167c28a5ce0a0f876a2c54b07bee"
+    },
+    {
+      "name": "parry1",
+      "sha256": "eec4c73dbfac3e2e8be176ea0de03338c978ad0e38344f5d7c23186fd0b09866"
+    },
+    {
+      "name": "parry2",
+      "sha256": "12019143d220126cf6f8502c0916430b24f4da37e14f99b03fa7aef4ed50489e"
+    },
+    {
+      "name": "split1",
+      "sha256": "46231e160240356ee703e453ec76a903da6f41eb167982fe06723bf7e6f939ea"
+    },
+    {
+      "name": "split2",
+      "sha256": "dcf1989f716de1f4d9b6ee16b6098e7042ef5795c3b00ebc67eea9b32d289a8b"
+    },
+    {
+      "name": "swirl1",
+      "sha256": "ef2ea52fb4e04e3677823909b393ed80e78d739b783bf580ef4d7a64153d05f3"
+    },
+    {
+      "name": "swirl2",
+      "sha256": "72a96aed1f3aa39ffebe44154afeb8540f4869a0067280486061d9a9a56e80d5"
+    },
+    {
+      "name": "tine1",
+      "sha256": "bf83beed7f79c394c7f2a5d8e16b7e5dd0ca3c0ecff5b70cc13d07ce04a4d996"
+    },
+    {
+      "name": "tine2",
+      "sha256": "1ffe266455c4024f8ea97d2c5a5654762f8558214544f1570e6e1d45c9ef33ea"
+    },
+    {
+      "name": "wind1",
+      "sha256": "611b54e9adf35dc558e5ef7261d1a2ed58d6719b4a48aec9032e71fb10af0b0a"
+    },
+    {
+      "name": "wind2",
+      "sha256": "1e88e59d885bef476dfc288a0cb508c22a1e7d16d01fb3edbd1b3972ee4ab53d"
+    }
+  ]
+}
